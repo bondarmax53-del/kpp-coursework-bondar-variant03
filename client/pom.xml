@@ -52,6 +52,7 @@
                     <options>
                         <option>-Dfile.encoding=UTF-8</option>
                         <option>-Dstdout.encoding=UTF-8</option>
+                        <option>-Dstderr.encoding=UTF-8</option>
                     </options>
                 </configuration>
             </plugin>
